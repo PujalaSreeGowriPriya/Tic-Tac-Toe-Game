@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    margin-top:4vh;
+    color: white;
+    font-size: 45px;
+    text-align: center;
+}
+body{
+    background-color: rgb(29, 4, 29);
+    display: flex;
+    justify-content: center;
+}
+.container{
+    height: 80vh;   
+}
+.game{ 
+    height:60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 4vh;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    height: 18vmin;
+    width:18vmin;
+    color: rgb(29, 4, 29);
+    border: 2px solid white;
+    background-color: rgb(255, 255, 255);
+    margin: 4px;
+    border-radius: 8px;
+    font-size: 38px;
+}
+.reset{
+    height: 6vmin;
+    width: 13vmin;
+    border: 2px solid white;
+    margin-top: 5vh;
+    border-radius: 8px;
+    font-size: 17px;
+}
